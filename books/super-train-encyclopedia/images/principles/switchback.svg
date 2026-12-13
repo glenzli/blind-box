@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" width="880" height="460" role="img" aria-labelledby="title desc">
+  <title id="title">箱根登山电车的折返</title>
+  <desc id="desc">从上面看，来车沿下方线路驶入右边的折返线。整车越过道岔停稳后，道岔接通上方线路，列车换向开出。</desc>
+  <rect width="880" height="460" rx="22" fill="#f6f8fa"/>
+  <g font-family="system-ui, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M55 343L275 263Q382 222 466 222H812 M55 101L275 181Q382 222 466 222" stroke="#d4dee6" stroke-width="54" fill="none"/>
+    <path d="M55 343L275 263Q382 222 466 222H812 M55 101L275 181Q382 222 466 222" stroke="#91a4b1" stroke-width="44" stroke-dasharray="2 16" stroke-linecap="butt" fill="none"/>
+    <path d="M55 343L275 263Q382 222 466 222H812 M55 101L275 181Q382 222 466 222" stroke="#455b72" stroke-width="25" fill="none"/>
+    <path d="M55 343L275 263Q382 222 466 222H812 M55 101L275 181Q382 222 466 222" stroke="#edf2f6" stroke-width="17" fill="none"/>
+    <path d="M810 189V255" stroke="#243a52" stroke-width="10"/>
+    <path d="M76 335L271 264" stroke="#ae5a05" stroke-width="7"/>
+    <path d="M284 259L244 256L255 287Z" fill="#ae5a05"/>
+    <path d="M278 182L77 109" stroke="#176f99" stroke-width="7"/>
+    <path d="M63 104L93 131L104 100Z" fill="#176f99"/>
+    <text x="181" y="389" font-size="26" font-weight="600" fill="#924f0d" text-anchor="middle">① 驶入折返线</text>
+    <text x="199" y="68" font-size="20" font-weight="600" fill="#17658a" text-anchor="middle">③ 另一端领头上山</text>
+    <text x="619" y="104" font-size="25" font-weight="600" fill="#1f3247" text-anchor="middle">② 停稳，换一端开</text>
+    <g transform="translate(484 179)">
+      <rect width="288" height="86" rx="16" stroke="#25384d" stroke-width="5" fill="#f5f7fb"/>
+      <path d="M17 8H271M17 78H271" stroke="#ac3741" stroke-width="8"/>
+      <rect x="23" y="24" width="38" height="38" fill="#4bbbec" stroke="#22384e" stroke-width="4"/>
+      <circle cx="245" cy="43" r="20" fill="#ffbf48" stroke="#22384e" stroke-width="4"/>
+      <rect x="90" y="24" width="108" height="38" rx="6" fill="#ccd7e1"/>
+      <path d="M99 31H189M99 43H189M99 55H189" stroke="#7b8d9d" stroke-width="4"/>
+    </g>
+    <path d="M355 222L387 305H449" fill="none" stroke="#34495d" stroke-width="2"/>
+    <circle cx="355" cy="222" r="5" fill="#34495d"/>
+    <text x="409" y="339" font-size="21" font-weight="600" fill="#1f3247" text-anchor="middle">道岔</text>
+    <path d="M741 156H513L530 143M513 156L530 169" stroke="#176f99" stroke-width="5" fill="none"/>
+    <path d="M515 288H743L726 275M743 288L726 301" stroke="#ae5a05" stroke-width="5" fill="none"/>
+    <text x="601" y="392" font-size="24" font-weight="600" fill="#1f3247" text-anchor="middle">金圆点先进来，蓝方块先出去。</text>
+  </g>
+</svg>

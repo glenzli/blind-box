@@ -1,0 +1,26 @@
+<svg xml:lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 399" role="img" aria-labelledby="title desc">
+  <title id="title">Overhead view of the 500 and 700 Series noses</title>
+  <desc id="desc">The tips start at the same line. The 500 Series nose is long and narrow. The 700 Series nose is wider and flatter. Arrows pass around each nose from right to left.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 12 12" markerWidth="16" markerHeight="16" refX="10" refY="6" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M1 1l10 5-10 5z" fill="#18677d"/>
+    </marker>
+  </defs>
+  <rect width="960" height="399" fill="#f8fafb"/>
+  <g fill="none" stroke="#cad4db" stroke-width="3">
+    <path d="M62 113h760M62 145h760M62 283h760M62 315h760"/>
+    <path d="M730 60v283" stroke-dasharray="6 8"/>
+  </g>
+  <path d="M67 92h244q104 0 281 18 108 11 138 20-30 9-138 20-177 18-281 18H67z" fill="#9eb2c4" stroke="#4b6478" stroke-width="3"/>
+  <path d="M67 262h473q150 0 182 25 20 12 0 24-32 25-182 25H67z" fill="#edf0f2" stroke="#4b6478" stroke-width="3"/>
+  <path d="M484 116q38 0 88 11v6q-50 12-88 12zM521 281q36 0 68 13v10q-32 12-68 12z" fill="#465e74"/>
+  <g fill="none" stroke="#18677d" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M904 121q-153 2-205-19Q599 76 443 74"/>
+    <path d="M904 139q-153-2-205 19-100 26-256 28"/>
+    <path d="M904 288q-136 2-181-31-38-34-259-23"/>
+    <path d="M904 309q-136-2-181 31-38 34-259 24"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="31" font-weight="650" fill="#263a45" text-anchor="middle">
+    <text x="171" y="141">500 Series</text><text x="171" y="310">700 Series</text>
+  </g>
+</svg>

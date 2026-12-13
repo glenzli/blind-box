@@ -1,0 +1,38 @@
+<svg xml:lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">An L0 maglev rolls at low speed and lifts inside its guideway when faster</title>
+  <desc id="desc">On the left, rubber wheels rest on the guideway floor at low speed. On the right, the wheels retract at high speed and magnetic forces between onboard superconducting magnets and sidewall coils hold the train up between the walls. The real gap is about 10 cm and appears enlarged here.</desc>
+  <defs>
+    <marker id="blueArrow" viewBox="0 0 18 18" refX="15" refY="9" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto"><path d="M2 2 16 9 2 16Z" fill="#4c8fb5"/></marker>
+  </defs>
+  <rect width="1200" height="675" rx="34" fill="#fff9ed"/>
+  <path d="M400 50V625" stroke="#d9d2c4" stroke-width="4" stroke-dasharray="12 14"/>
+  <g font-family="system-ui, sans-serif" fill="#25364a" text-anchor="middle">
+    <text x="205" y="72" font-size="34" font-weight="800">Slow: wheels down</text>
+    <text x="800" y="72" font-size="34" font-weight="800">Fast: wheels up</text>
+  </g>
+  <path d="M48 164V574H362V164" fill="#d9e0e2" stroke="#25364a" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M77 191V550H333V191" fill="#f6f0e4" stroke="#81919b" stroke-width="6"/>
+  <path d="M94 400V279Q94 201 171 201H239Q316 201 316 279V400Z" fill="#69a7bf" stroke="#25364a" stroke-width="9"/>
+  <path d="M128 286Q128 240 174 240H236Q282 240 282 286V316H128Z" fill="#dff2f6" stroke="#25364a" stroke-width="6"/>
+  <path d="M205 240V316" stroke="#25364a" stroke-width="6"/>
+  <g fill="#414f58" stroke="#25364a" stroke-width="6"><circle cx="140" cy="445" r="34"/><circle cx="270" cy="445" r="34"/></g>
+  <path d="M94 486H316" stroke="#8b938f" stroke-width="12" stroke-linecap="round"/>
+  <path d="M140 479V486M270 479V486" stroke="#25364a" stroke-width="10"/>
+  <text x="205" y="536" text-anchor="middle" font-family="system-ui, sans-serif" font-size="28" font-weight="750" fill="#25364a">Wheels touch the floor</text>
+  <path d="M438 132V604H1160V132" fill="#d9e0e2" stroke="#25364a" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M475 169V567H1123V169" fill="#f6f0e4" stroke="#81919b" stroke-width="6"/>
+  <g fill="none" stroke="#6b9bb6" stroke-width="10">
+    <path d="M493 250c58-70 58 70 0 0s-58 70 0 0"/><path d="M493 392c58-70 58 70 0 0s-58 70 0 0"/>
+    <path d="M1105 250c-58-70-58 70 0 0s58 70 0 0"/><path d="M1105 392c-58-70-58 70 0 0s58 70 0 0"/>
+  </g>
+  <path d="M582 389V254Q582 161 683 151H915Q1016 161 1016 254V389Z" fill="#69a7bf" stroke="#25364a" stroke-width="10"/>
+  <path d="M657 223H938Q970 223 983 284H620Q629 240 657 223Z" fill="#dff2f6" stroke="#25364a" stroke-width="6"/>
+  <path d="M799 223V284" stroke="#25364a" stroke-width="6"/>
+  <rect x="561" y="332" width="55" height="104" rx="13" fill="#e2b85f" stroke="#25364a" stroke-width="7"/>
+  <rect x="982" y="332" width="55" height="104" rx="13" fill="#e2b85f" stroke="#25364a" stroke-width="7"/>
+  <g fill="#414f58" stroke="#25364a" stroke-width="5"><circle cx="667" cy="427" r="24"/><circle cx="931" cy="427" r="24"/></g>
+  <path d="M667 452V482M931 452V482" stroke="#7e8b91" stroke-width="5" stroke-dasharray="8 8"/>
+  <path d="M516 406C548 398 563 382 579 358M1082 406C1050 398 1035 382 1019 358" fill="none" stroke="#4c8fb5" stroke-width="8" stroke-linecap="round" marker-end="url(#blueArrow)"/>
+  <path d="M516 307C551 312 565 322 584 343M1082 307C1047 312 1033 322 1014 343" fill="none" stroke="#4c8fb5" stroke-width="8" stroke-linecap="round" marker-end="url(#blueArrow)"/>
+  <text x="799" y="528" text-anchor="middle" font-family="system-ui, sans-serif" font-size="29" font-weight="750" fill="#25364a">A gap opens below</text>
+</svg>

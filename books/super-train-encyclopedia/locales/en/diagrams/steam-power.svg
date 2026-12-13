@@ -1,0 +1,78 @@
+<svg xml:lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Steam pushes a piston and rods turn the wheels</title>
+  <desc id="desc">In a locomotive cutaway, a fire heats the cylindrical boiler. Steam travels to a cylinder and pushes the piston. The piston rod and connecting rod turn the large driving wheels.</desc>
+  <defs>
+    <marker id="steamArrow" viewBox="0 0 18 18" refX="16" refY="9" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M2 2 16 9 2 16Z" fill="#448cad"/>
+    </marker>
+    <marker id="moveArrow" viewBox="0 0 18 18" refX="16" refY="9" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M2 2 16 9 2 16Z" fill="#c76857"/>
+    </marker>
+    <clipPath id="boilerClip">
+      <path d="M278 173H747A91 91 0 0 1 838 264V366A91 91 0 0 1 747 457H278Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="675" rx="34" fill="#fff9ed"/>
+  <path d="M68 582H1132" stroke="#667687" stroke-width="22" stroke-linecap="round"/>
+  <path d="M88 616H1112" stroke="#a77d5b" stroke-width="15" stroke-dasharray="86 34" stroke-linecap="round"/>
+
+  <!-- 驾驶室和真正的火箱在锅炉后部。 -->
+  <path d="M92 483V164H292V483Z" fill="#6da891" stroke="#25364a" stroke-width="9"/>
+  <path d="M121 196H250V296H121Z" fill="#d9edf4" stroke="#25364a" stroke-width="7"/>
+  <path d="M170 443V306H287V443Z" fill="#8b6253" stroke="#25364a" stroke-width="8"/>
+  <path d="M193 416Q207 374 221 416Q230 381 242 414Q236 444 218 457Q199 444 193 416Z" fill="#e98a4a"/>
+  <path d="M206 423Q217 399 228 423Q226 440 217 447Q208 440 206 423Z" fill="#f1c46b"/>
+
+  <!-- 圆筒锅炉剖面：下方是水，上方是蒸汽空间。 -->
+  <path d="M278 173H747A91 91 0 0 1 838 264V366A91 91 0 0 1 747 457H278Z" fill="#dfe8df" stroke="#25364a" stroke-width="10"/>
+  <g clip-path="url(#boilerClip)">
+    <rect x="268" y="319" width="580" height="148" fill="#8ebfd0"/>
+    <path d="M284 319Q350 302 416 319T548 319T680 319T812 319" fill="none" stroke="#f7fbfb" stroke-width="7"/>
+    <g stroke="#b27a58" stroke-width="9" stroke-linecap="round" opacity=".85">
+      <path d="M279 389H780"/><path d="M279 418H780"/>
+    </g>
+  </g>
+  <path d="M510 173V128H610V173" fill="#6da891" stroke="#25364a" stroke-width="9"/>
+  <path d="M742 173V92H798V173" fill="#465d73" stroke="#25364a" stroke-width="9"/>
+  <path d="M721 92H818" stroke="#25364a" stroke-width="12" stroke-linecap="round"/>
+
+  <!-- 蒸汽到汽缸。 -->
+  <path d="M557 156C624 115 707 126 752 179C793 228 837 270 915 321" fill="none" stroke="#448cad" stroke-width="7" stroke-linecap="round" marker-end="url(#steamArrow)"/>
+  <g fill="none" stroke="#f7fbfb" stroke-width="9" stroke-linecap="round" opacity=".9">
+    <path d="M430 257q23-34 46 0"/><path d="M510 234q23-34 46 0"/><path d="M594 257q23-34 46 0"/>
+  </g>
+
+  <!-- 前方汽缸、活塞杆、连杆和大动轮。 -->
+  <rect x="884" y="321" width="198" height="111" rx="34" fill="#d7a763" stroke="#25364a" stroke-width="9"/>
+  <rect x="922" y="342" width="55" height="69" rx="13" fill="#c76857" stroke="#25364a" stroke-width="7"/>
+  <path d="M949 376H840" stroke="#c76857" stroke-width="11" stroke-linecap="round"/>
+  <g fill="#4f6477" stroke="#25364a" stroke-width="10">
+    <circle cx="529" cy="493" r="100"/>
+    <circle cx="779" cy="493" r="100"/>
+    <circle cx="1031" cy="498" r="58"/>
+  </g>
+  <g fill="#e9c66f" stroke="#25364a" stroke-width="7">
+    <circle cx="529" cy="493" r="25"/>
+    <circle cx="779" cy="493" r="25"/>
+    <circle cx="1031" cy="498" r="18"/>
+    <circle cx="563" cy="456" r="17"/>
+    <circle cx="813" cy="456" r="17"/>
+  </g>
+  <path d="M840 376 813 456" fill="none" stroke="#c76857" stroke-width="12" stroke-linecap="round"/>
+  <path d="M563 456H813" fill="none" stroke="#c76857" stroke-width="11" stroke-linecap="round"/>
+  <path d="M457 493A76 76 0 0 1 544 419" fill="none" stroke="#c76857" stroke-width="6" stroke-linecap="round" marker-end="url(#moveArrow)"/>
+  <path d="M707 493A76 76 0 0 1 794 419" fill="none" stroke="#c76857" stroke-width="6" stroke-linecap="round" marker-end="url(#moveArrow)"/>
+
+  <!-- 三个短标签对应一条完整因果链。 -->
+  <g font-family="system-ui, sans-serif" font-size="31" font-weight="800" text-anchor="middle" fill="#25364a">
+    <text x="207" y="92">Fire heats boiler</text>
+    <text x="924" y="278">Steam pushes piston</text>
+    <text x="666" y="645">Rods turn wheels</text>
+  </g>
+  <g fill="none" stroke="#637588" stroke-width="4" stroke-linecap="round">
+    <path d="M207 106V164"/>
+    <path d="M924 290 945 321"/>
+    <path d="M666 612V575"/>
+  </g>
+</svg>

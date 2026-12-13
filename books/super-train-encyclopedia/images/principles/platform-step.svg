@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" width="880" height="460" role="img" aria-labelledby="title desc">
+  <title id="title">车门离站台有多远？</title>
+  <desc id="desc">两车在相同的轨距上运行。迷你新干线的车身窄，伸出踏板后，门边的缝就变小了。图中间隙经过放大。</desc>
+  <rect width="880" height="460" rx="22" fill="#f6f8fa"/>
+  <g font-family="system-ui, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(192 0)">
+      <text x="23" y="53" font-size="28" font-weight="600" fill="#1f3247" text-anchor="middle">宽车身</text>
+      <path d="M-149 332H150" stroke="#d2dae2" stroke-width="16"/>
+      <path d="M-68 310H-49V333H-68ZM49 310H68V333H49Z" fill="#485e70"/>
+      <path d="M-65 258H65V283H-65Z" fill="#475a67"/>
+      <path d="M-67 271H-49V306H-67ZM49 271H67V306H49Z" fill="#334457" stroke="#1a3045" stroke-width="4"/>
+      <path d="M-144 244V119Q-144 87 -112 87H112Q144 87 144 119V244Z" stroke="#2a4056" stroke-width="5" fill="#e2ebef"/>
+      <path d="M-141 198H141" stroke="#24538d" stroke-width="19" stroke-linecap="butt"/>
+      <rect x="-124" y="116" width="248" height="56" rx="12" fill="#2b4157"/>
+      <path d="M-10 124L-33 163M2 124L-21 163" stroke="#506a80" stroke-width="5"/>
+      <path d="M-131 253H131" stroke="#647788" stroke-width="15"/>
+      <path d="M154 243H221V339H165V262H154Z" fill="#c8d3db"/>
+      <path d="M154 243H221" stroke="#485e70" stroke-width="6" stroke-linecap="butt"/>
+      <text x="187" y="220" font-size="17" font-weight="600" fill="#1f3247" text-anchor="middle">站台</text>
+      <path d="M-49 345V366M49 345V366M-49 356H49" stroke="#1877a3" stroke-width="4"/>
+      <text x="0" y="394" font-size="21" font-weight="600" fill="#176c91" text-anchor="middle">1,435 mm</text>
+    </g>
+    <g transform="translate(630 0)">
+      <text x="23" y="53" font-size="28" font-weight="600" fill="#1f3247" text-anchor="middle">迷你新干线</text>
+      <path d="M-149 332H150" stroke="#d2dae2" stroke-width="16"/>
+      <path d="M-68 310H-49V333H-68ZM49 310H68V333H49Z" fill="#485e70"/>
+      <path d="M-65 258H65V283H-65Z" fill="#475a67"/>
+      <path d="M-67 271H-49V306H-67ZM49 271H67V306H49Z" fill="#334457" stroke="#1a3045" stroke-width="4"/>
+      <path d="M-113 244V119Q-113 87 -81 87H81Q113 87 113 119V244Z" stroke="#2a4056" stroke-width="5" fill="#e2ebef"/>
+      <path d="M-110 198H110" stroke="#286676" stroke-width="19" stroke-linecap="butt"/>
+      <rect x="-93" y="116" width="186" height="56" rx="12" fill="#2b4157"/>
+      <path d="M-10 124L-33 163M2 124L-21 163" stroke="#506a80" stroke-width="5"/>
+      <path d="M-100 253H100" stroke="#647788" stroke-width="15"/>
+      <path d="M154 243H221V339H165V262H154Z" fill="#c8d3db"/>
+      <path d="M154 243H221" stroke="#485e70" stroke-width="6" stroke-linecap="butt"/>
+      <text x="187" y="220" font-size="17" font-weight="600" fill="#1f3247" text-anchor="middle">站台</text>
+      <path d="M-49 345V366M49 345V366M-49 356H49" stroke="#1877a3" stroke-width="4"/>
+      <text x="0" y="394" font-size="21" font-weight="600" fill="#176c91" text-anchor="middle">1,435 mm</text>
+    </g>
+    <path d="M440 49V392" stroke="#d5dfe7" stroke-width="2"/>
+    <path d="M714 244H775V254H714" fill="#ffce63" stroke="#754c0a" stroke-width="3"/>
+    <path d="M758 244V145H787" stroke="#9a5907" fill="none" stroke-width="3"/>
+    <text x="806" y="132" font-size="21" font-weight="600" fill="#824b09" text-anchor="middle">伸缩踏板</text>
+    <text x="440" y="436" font-size="24" font-weight="600" fill="#1f3247" text-anchor="middle">轨距相同，门边的缝却不一样</text>
+  </g>
+</svg>

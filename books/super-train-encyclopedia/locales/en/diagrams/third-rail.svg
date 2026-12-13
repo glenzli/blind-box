@@ -1,0 +1,44 @@
+<svg xml:lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">A collector shoe draws power from a third rail</title>
+  <desc id="desc">A continuous arm extends from the train’s bogie. The collector shoe on the end touches the covered third rail. Thin blue arrows trace electricity from the rail through the shoe and its arm into the car.</desc>
+  <defs>
+    <marker id="electricArrow" viewBox="0 0 18 18" refX="15" refY="9" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M2 2 16 9 2 16Z" fill="#3f7fa5"/>
+    </marker>
+    <marker id="labelArrow" viewBox="0 0 18 18" refX="15" refY="9" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M2 2 16 9 2 16Z" fill="#526c7b"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="675" rx="34" fill="#fff9ed"/>
+
+  <path d="M82 98H886Q940 98 958 151L991 250H82Z" fill="#c96861" stroke="#25364a" stroke-width="11" stroke-linejoin="round"/>
+  <rect x="150" y="145" width="704" height="54" rx="19" fill="#dcebf0" stroke="#25364a" stroke-width="8"/>
+  <rect x="185" y="270" width="640" height="76" rx="28" fill="#3d5364" stroke="#25364a" stroke-width="10"/>
+  <g fill="#647f91" stroke="#25364a" stroke-width="10">
+    <circle cx="310" cy="431" r="91"/><circle cx="710" cy="431" r="91"/>
+  </g>
+  <g fill="#d9b965" stroke="#25364a" stroke-width="8"><circle cx="310" cy="431" r="28"/><circle cx="710" cy="431" r="28"/></g>
+  <path d="M120 525H865" stroke="#6f7f8c" stroke-width="34" stroke-linecap="round"/>
+  <path d="M120 516H865" stroke="#dbe2e7" stroke-width="8" stroke-linecap="round"/>
+
+  <path d="M778 326 852 366 925 453" fill="none" stroke="#364b5a" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="902" y="437" width="170" height="36" rx="14" fill="#364b5a" stroke="#25364a" stroke-width="7"/>
+
+  <g fill="#d7b96e" stroke="#25364a" stroke-width="7">
+    <path d="M918 550h43v76h-43zM1080 550h43v76h-43z"/>
+  </g>
+  <rect x="882" y="482" width="278" height="61" rx="10" fill="#648da5" stroke="#25364a" stroke-width="9"/>
+  <path d="M870 462V418Q870 389 900 389H1145Q1170 389 1170 418V459" fill="none" stroke="#9aabaf" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M926 474H1060" stroke="#73ac96" stroke-width="9" stroke-linecap="round"/>
+
+  <path d="M1080 500H982Q946 500 930 467L852 369 778 326V236" fill="none" stroke="#3f7fa5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#electricArrow)"/>
+  <rect x="647" y="116" width="264" height="72" rx="24" fill="#dceaf1" stroke="#3f7fa5" stroke-width="6"/>
+  <text x="779" y="163" font-family="system-ui, sans-serif" font-size="34" font-weight="760" text-anchor="middle" fill="#315f7b">Power to train</text>
+
+  <g font-family="system-ui, sans-serif" font-size="34" font-weight="760" fill="#25364a">
+    <text x="735" y="600">Power rail</text>
+    <path d="M858 587 948 530" fill="none" stroke="#526c7b" stroke-width="5" stroke-linecap="round" marker-end="url(#labelArrow)"/>
+    <text x="900" y="347">Collector shoe</text>
+    <path d="M1019 355 1001 449" fill="none" stroke="#526c7b" stroke-width="5" stroke-linecap="round" marker-end="url(#labelArrow)"/>
+  </g>
+</svg>

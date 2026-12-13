@@ -1,0 +1,389 @@
+{
+  "formatVersion": 1,
+  "id": "super-train-encyclopedia",
+  "title": "火车图鉴",
+  "language": "zh-CN",
+  "description": "翻看 160 张车型卡，玩 27 组三维演示。挑一辆喜欢的车，看看蒸汽怎样推动车轮、列车怎样折返上山。中英双语，适合亲子共读。",
+  "author": "GPT 5.6 Sol, GPT 6.1 Sol, GPT 6.2 Sol",
+  "source": {
+    "repository": "https://github.com/glenzli/blind-box",
+    "path": "books/super-train-encyclopedia"
+  },
+  "license": {
+    "name": "CC0 1.0 Universal",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "cover": {
+    "src": "images/cover-train-atlas.webp",
+    "alt": "《火车图鉴》封面。白底上是蓝色平面插画，一列概念火车沿同一条铁轨，从蒸汽机车过渡到电力客车和流线车头。"
+  },
+  "volumes": [
+    {
+      "id": "trains",
+      "title": "车型与原理"
+    },
+    {
+      "id": "reference",
+      "title": "索引与资料"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "start",
+      "file": "README.md",
+      "title": "从一张照片出发"
+    },
+    {
+      "id": "train-parts",
+      "file": "01_how_trains_move.md",
+      "title": "1. 把火车拆开看看",
+      "volume": "trains"
+    },
+    {
+      "id": "steam-locomotives",
+      "file": "02_steam_origins.md",
+      "title": "2. 呼哧呼哧，火车从蒸汽开始",
+      "volume": "trains"
+    },
+    {
+      "id": "power",
+      "file": "03_power_revolution.md",
+      "title": "3. 电力、柴油和新能量",
+      "volume": "trains"
+    },
+    {
+      "id": "high-speed-pioneers",
+      "file": "04_high_speed_pioneers.md",
+      "title": "4. 高速列车怎样长大",
+      "volume": "trains"
+    },
+    {
+      "id": "high-speed-specialists",
+      "file": "05_high_speed_specialists.md",
+      "title": "5. 高速列车各有绝招",
+      "volume": "trains"
+    },
+    {
+      "id": "city-trains",
+      "file": "06_city_trains.md",
+      "title": "6. 城市里的站站停",
+      "volume": "trains"
+    },
+    {
+      "id": "regional-trains",
+      "file": "07_regional_trains.md",
+      "title": "7. 穿过田野、海边和小城",
+      "volume": "trains"
+    },
+    {
+      "id": "airport-and-express",
+      "file": "08_express_airport.md",
+      "title": "8. 去机场和远方的特急",
+      "volume": "trains"
+    },
+    {
+      "id": "sleeper-and-scenic",
+      "file": "09_sleeper_scenic.md",
+      "title": "9. 会睡觉、看风景和变装",
+      "volume": "trains"
+    },
+    {
+      "id": "work-trains",
+      "file": "10_work_trains.md",
+      "title": "10. 火车头和铁路工作队",
+      "volume": "trains"
+    },
+    {
+      "id": "unusual-guideways",
+      "file": "11_unusual_guideways.md",
+      "title": "11. 骑梁、倒挂、胶轮和磁浮",
+      "volume": "trains"
+    },
+    {
+      "id": "mountain-railways",
+      "file": "12_mountain_railways.md",
+      "title": "12. 爬山的火车",
+      "volume": "trains"
+    },
+    {
+      "id": "index-by-place",
+      "file": "INDEX_BY_PLACE.md",
+      "title": "国家与铁路公司索引",
+      "volume": "reference"
+    },
+    {
+      "id": "japan-train-guide",
+      "file": "JAPAN_TRAIN_GUIDE.md",
+      "title": "日本列车专题导航",
+      "volume": "reference"
+    },
+    {
+      "id": "glossary",
+      "file": "GLOSSARY.md",
+      "title": "火车词语小字典",
+      "volume": "reference"
+    },
+    {
+      "id": "sources",
+      "file": "SOURCES.md",
+      "title": "事实来源",
+      "volume": "reference"
+    },
+    {
+      "id": "train-image-credits",
+      "file": "IMAGE_CREDITS.md",
+      "title": "车型图片来源与许可",
+      "volume": "reference"
+    },
+    {
+      "id": "mechanism-photo-credits",
+      "file": "PRINCIPLE_PHOTO_CREDITS.md",
+      "title": "原理实拍来源与许可",
+      "volume": "reference"
+    },
+    {
+      "id": "generated-mechanism-images",
+      "file": "GENERATED_PRINCIPLE_IMAGES.md",
+      "title": "生成剖面图记录",
+      "volume": "reference"
+    },
+    {
+      "id": "style-guide",
+      "file": "STYLE_GUIDE.md",
+      "title": "写作与绘图约定",
+      "volume": "reference"
+    }
+  ],
+  "components": {
+    "train-gallery": {
+      "entry": "interactives/train-gallery.js"
+    },
+    "steam-drive": {
+      "entry": "interactives/steam-drive.js"
+    },
+    "turnout": {
+      "entry": "interactives/turnout.js"
+    },
+    "bogie-curve": {
+      "entry": "interactives/bogie-curve.js"
+    },
+    "suspended-monorail": {
+      "entry": "interactives/monorail.js",
+      "props": {
+        "type": "suspended"
+      }
+    },
+    "straddle-monorail": {
+      "entry": "interactives/monorail.js",
+      "props": {
+        "type": "straddle"
+      }
+    },
+    "rack-rail": {
+      "entry": "interactives/rack-rail.js"
+    },
+    "train-parts": {
+      "entry": "interactives/train-parts.js"
+    },
+    "steel-wheel": {
+      "entry": "interactives/wheel-rail.js",
+      "props": {
+        "mode": "steel"
+      }
+    },
+    "wheel-flange": {
+      "entry": "interactives/wheel-rail.js",
+      "props": {
+        "mode": "flange"
+      }
+    },
+    "pantograph": {
+      "entry": "interactives/current-collection.js",
+      "props": {
+        "type": "overhead"
+      }
+    },
+    "third-rail": {
+      "entry": "interactives/current-collection.js",
+      "props": {
+        "type": "third-rail"
+      }
+    },
+    "curve-cant": {
+      "entry": "interactives/structure-studies.js",
+      "props": {
+        "type": "cant"
+      }
+    },
+    "suspension": {
+      "entry": "interactives/structure-studies.js",
+      "props": {
+        "type": "suspension"
+      }
+    },
+    "coupler-force": {
+      "entry": "interactives/structure-studies.js",
+      "props": {
+        "type": "coupling"
+      }
+    },
+    "track-layers": {
+      "entry": "interactives/structure-studies.js",
+      "props": {
+        "type": "layers"
+      }
+    },
+    "wheel-slip": {
+      "entry": "interactives/wheel-rail.js",
+      "props": {
+        "mode": "slip"
+      }
+    },
+    "funicular": {
+      "entry": "interactives/funicular.js"
+    },
+    "rubber-guideway": {
+      "entry": "interactives/guideway-studies.js",
+      "props": {
+        "type": "rubber"
+      }
+    },
+    "maglev": {
+      "entry": "interactives/guideway-studies.js",
+      "props": {
+        "type": "maglev"
+      }
+    },
+    "diesel-drive": {
+      "entry": "interactives/power-and-brake.js",
+      "props": {
+        "type": "diesel"
+      }
+    },
+    "regenerative-braking": {
+      "entry": "interactives/regenerative-braking.js"
+    },
+    "supply-change": {
+      "entry": "interactives/supply-change.js"
+    },
+    "aerodynamic-nose": {
+      "entry": "interactives/aerodynamic-nose.js"
+    },
+    "movement-authority": {
+      "entry": "interactives/movement-authority.js"
+    },
+    "air-brake": {
+      "entry": "interactives/power-and-brake.js",
+      "props": {
+        "type": "air"
+      }
+    },
+    "platform-step": {
+      "entry": "interactives/platform-step.js"
+    },
+    "switchback": {
+      "entry": "interactives/switchback.js"
+    }
+  },
+  "locales": {
+    "en": {
+      "label": "English",
+      "title": "Train Atlas",
+      "description": "Explore 160 train cards and 27 interactive 3D models. Follow a steam piston or watch a mountain train change direction. Read together in English or Chinese.",
+      "cover": {
+        "src": "locales/en/cover.webp",
+        "alt": "Train Atlas cover. A blue illustration on white shows one imaginary train changing from steam to electric to high-speed shapes along a single track."
+      },
+      "volumeTitles": {
+        "trains": "Trains and How They Work",
+        "reference": "Indexes and References"
+      },
+      "chapters": {
+        "start": {
+          "file": "locales/en/README.md",
+          "title": "Start with a Picture"
+        },
+        "train-parts": {
+          "file": "locales/en/01_how_trains_move.md",
+          "title": "1. Let’s Take a Train Apart"
+        },
+        "steam-locomotives": {
+          "file": "locales/en/02_steam_origins.md",
+          "title": "2. Chuff, Chuff! The Age of Steam"
+        },
+        "power": {
+          "file": "locales/en/03_power_revolution.md",
+          "title": "3. Electricity, Diesel, and New Ways to Go"
+        },
+        "high-speed-pioneers": {
+          "file": "locales/en/04_high_speed_pioneers.md",
+          "title": "4. How High-Speed Trains Grew"
+        },
+        "high-speed-specialists": {
+          "file": "locales/en/05_high_speed_specialists.md",
+          "title": "5. Fast Trains with Special Talents"
+        },
+        "city-trains": {
+          "file": "locales/en/06_city_trains.md",
+          "title": "6. Stop by Stop Through the City"
+        },
+        "regional-trains": {
+          "file": "locales/en/07_regional_trains.md",
+          "title": "7. Across Fields, Coasts, and Small Towns"
+        },
+        "airport-and-express": {
+          "file": "locales/en/08_express_airport.md",
+          "title": "8. Express Trains to Airports and Farther Away"
+        },
+        "sleeper-and-scenic": {
+          "file": "locales/en/09_sleeper_scenic.md",
+          "title": "9. Trains for Sleeping, Sightseeing, and Dressing Up"
+        },
+        "work-trains": {
+          "file": "locales/en/10_work_trains.md",
+          "title": "10. Locomotives and the Railway Work Crew"
+        },
+        "unusual-guideways": {
+          "file": "locales/en/11_unusual_guideways.md",
+          "title": "11. Straddle, Hang, Roll, or Float"
+        },
+        "mountain-railways": {
+          "file": "locales/en/12_mountain_railways.md",
+          "title": "12. Trains That Climb Mountains"
+        },
+        "index-by-place": {
+          "file": "locales/en/INDEX_BY_PLACE.md",
+          "title": "Index by Place and Railway"
+        },
+        "japan-train-guide": {
+          "file": "locales/en/JAPAN_TRAIN_GUIDE.md",
+          "title": "A Guide to the Trains of Japan"
+        },
+        "glossary": {
+          "file": "locales/en/GLOSSARY.md",
+          "title": "A Little Railway Dictionary"
+        },
+        "sources": {
+          "file": "locales/en/SOURCES.md",
+          "title": "Sources"
+        },
+        "train-image-credits": {
+          "file": "locales/en/IMAGE_CREDITS.md",
+          "title": "Train Image Credits and Licenses"
+        },
+        "mechanism-photo-credits": {
+          "file": "locales/en/PRINCIPLE_PHOTO_CREDITS.md",
+          "title": "Mechanism Photo Credits and Licenses"
+        },
+        "generated-mechanism-images": {
+          "file": "locales/en/GENERATED_PRINCIPLE_IMAGES.md",
+          "title": "Generated Cutaway Illustrations"
+        },
+        "style-guide": {
+          "file": "locales/en/STYLE_GUIDE.md",
+          "title": "Writing and Illustration Guide"
+        }
+      }
+    }
+  }
+}

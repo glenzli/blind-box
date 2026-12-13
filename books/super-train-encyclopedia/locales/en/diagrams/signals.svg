@@ -1,0 +1,29 @@
+<svg xml:lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 316" role="img" aria-labelledby="title desc">
+  <title id="title">Movement authority for two trains on one track</title>
+  <desc id="desc">Both trains move to the right. The following train stopped before its previous limit while the train ahead moved farther away. With new authority, the following train can advance as far as its new limit.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 12 12" markerWidth="15" markerHeight="15" refX="10" refY="6" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M1 1l10 5-10 5z" fill="#17677c"/>
+    </marker>
+    <g id="train">
+      <path d="M0 93h206q55 0 66 48v47H0z" fill="#d8dfe3" stroke="#465760" stroke-width="3"/>
+      <path d="M221 95q46 4 51 46v47h-31v-54z" fill="#253742"/>
+      <path d="M1 160h270" stroke="#ba6c3d" stroke-width="10"/>
+      <path d="M10 115h195" stroke="#546977" stroke-width="22" stroke-dasharray="31 9"/>
+      <path d="M34 102v84m74-84v84m74-84v84" stroke="#80929b" stroke-width="3" fill="none"/>
+      <g fill="#475762"><circle cx="39" cy="196" r="15"/><circle cx="69" cy="196" r="15"/><circle cx="199" cy="196" r="15"/><circle cx="229" cy="196" r="15"/></g>
+    </g>
+  </defs>
+  <rect width="960" height="316" fill="#f8fafb"/>
+  <path d="M30 211h900" stroke="#576875" stroke-width="4"/>
+  <path d="M37 222h886" stroke="#bbc9d0" stroke-width="9" stroke-dasharray="12 12"/>
+  <use href="#train" x="36"/><use href="#train" x="648"/>
+  <path d="M328 86v134" stroke="#6f7e89" stroke-width="3" stroke-dasharray="7 7"/>
+  <path d="M554 86v134" stroke="#ad6c32" stroke-width="4"/>
+  <path d="M315 247h220" stroke="#17677c" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <g font-family="system-ui, sans-serif" font-size="29" font-weight="650" fill="#263a45" text-anchor="middle">
+    <text x="141" y="72">Following train</text><text x="794" y="72">Train ahead</text>
+    <text x="328" y="71">Old limit</text><text x="554" y="71">New limit</text>
+    <text x="432" y="286">New authority lets the following train move on</text>
+  </g>
+</svg>

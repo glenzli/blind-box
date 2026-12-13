@@ -1,0 +1,42 @@
+<svg xml:lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Two funicular cars on one slope</title>
+  <desc id="desc">The track splits into a passing loop halfway up the hill. The red car goes up on the lower branch while the blue car goes down on the upper one. One cable connects them around a pulley at the top.</desc>
+  <defs>
+    <marker id="upArrow" viewBox="0 0 28 28" refX="26" refY="14" markerWidth="28" markerHeight="28" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M2 2 26 14 2 26Z" fill="#d95d4f"/>
+    </marker>
+    <marker id="downArrow" viewBox="0 0 28 28" refX="26" refY="14" markerWidth="28" markerHeight="28" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M2 2 26 14 2 26Z" fill="#3b82c4"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="675" rx="34" fill="#fff9ed"/>
+  <path d="M38 642 1125 70" stroke="#eadfcb" stroke-width="112" stroke-linecap="round" opacity=".72"/>
+
+  <g fill="none" stroke-linecap="round">
+    <path d="M70 602c230-121 294-110 426-139 220-48 337-248 616-365" stroke="#667687" stroke-width="23"/>
+    <path d="M70 602c229-121 278-235 422-287 232-84 367-92 620-217" stroke="#667687" stroke-width="23"/>
+    <path d="M70 595c230-121 294-110 426-139 220-48 337-248 616-365" stroke="#d8e0e7" stroke-width="6"/>
+    <path d="M70 595c229-121 278-235 422-287 232-84 367-92 620-217" stroke="#d8e0e7" stroke-width="6"/>
+  </g>
+
+  <path d="M519 389c211-69 411-239 527-283q28-15 50 5c-126 54-266 94-404 76" fill="none" stroke="#25364a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1070" cy="104" r="58" fill="#ffd166" stroke="#25364a" stroke-width="10"/>
+  <circle cx="1070" cy="104" r="20" fill="#fff9ed" stroke="#25364a" stroke-width="7"/>
+  <path d="M1004 104h132" stroke="#25364a" stroke-width="8" stroke-linecap="round"/>
+
+  <g transform="translate(430 430) rotate(-25) scale(.66)">
+    <path d="M-120 52v-120c0-42 34-76 76-76H72c42 0 76 34 76 76V52Z" fill="#ef6a5b" stroke="#25364a" stroke-width="9"/>
+    <path d="M-70-108h76v64h-76zm104 0h76v64H34z" fill="#dff2fb" stroke="#25364a" stroke-width="7"/>
+    <g fill="#465d73" stroke="#25364a" stroke-width="7"><circle cx="-72" cy="61" r="35"/><circle cx="98" cy="61" r="35"/></g>
+  </g>
+  <g transform="translate(620 220) rotate(-25) scale(.66)">
+    <path d="M-148 52v-120c0-42 34-76 76-76H44c42 0 76 34 76 76V52Z" fill="#4f9bd8" stroke="#25364a" stroke-width="9"/>
+    <path d="M-102-108h76v64h-76zm104 0h76v64H2z" fill="#dff2fb" stroke="#25364a" stroke-width="7"/>
+    <g fill="#465d73" stroke="#25364a" stroke-width="7"><circle cx="-96" cy="61" r="35"/><circle cx="74" cy="61" r="35"/></g>
+  </g>
+
+  <path d="M185 535 335 456" stroke="#d95d4f" stroke-width="9" stroke-linecap="round" marker-end="url(#upArrow)"/>
+  <path d="M912 171 790 232" stroke="#3b82c4" stroke-width="9" stroke-linecap="round" marker-end="url(#downArrow)"/>
+  <text x="122" y="518" font-family="system-ui, sans-serif" font-size="32" font-weight="700" fill="#d95d4f">Uphill</text>
+  <text x="893" y="228" font-family="system-ui, sans-serif" font-size="32" font-weight="700" fill="#3b82c4">Downhill</text>
+</svg>

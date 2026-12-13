@@ -1,0 +1,33 @@
+<svg xml:lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 406" role="img" aria-labelledby="title desc">
+  <title id="title">Two kinds of overhead power for a Eurostar</title>
+  <desc id="desc">The track continues from an AC section to a DC section with an unpowered gap in the wire. The AC path uses the transformer. The DC path bypasses it. Both paths lead through the same converter to the traction motor.</desc>
+  <defs>
+    <marker id="blue" viewBox="0 0 12 12" markerWidth="15" markerHeight="15" refX="10" refY="6" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M1 1l10 5-10 5z" fill="#17677c"/>
+    </marker>
+    <marker id="amber" viewBox="0 0 12 12" markerWidth="15" markerHeight="15" refX="10" refY="6" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M1 1l10 5-10 5z" fill="#915728"/>
+    </marker>
+  </defs>
+  <rect width="1040" height="406" fill="#f8fafb"/>
+  <path d="M55 89h369" stroke="#17677c" stroke-width="4"/>
+  <path d="M424 89h192" stroke="#9aa9b3" stroke-width="4" stroke-dasharray="10 7"/>
+  <path d="M616 89h369" stroke="#915728" stroke-width="4"/>
+  <path d="M47 351h946" stroke="#5c6b76" stroke-width="5"/>
+  <path d="M60 363h920" stroke="#c0cbd1" stroke-width="10" stroke-dasharray="15 10"/>
+  <path d="M116 166h641q147 0 185 140H116z" fill="#e1e7eb" stroke="#5c6b76" stroke-width="3"/>
+  <path d="M767 167q146 10 175 139h-77q-15-47-80-66z" fill="#d4ab5d"/>
+  <path d="M772 183q66 17 109 52h-87z" fill="#3e5563"/>
+  <path d="M200 165l49-47h-24m24 0 31 47" stroke="#5c6b76" stroke-width="4" fill="none"/>
+  <g fill="#364952"><circle cx="227" cy="324" r="23"/><circle cx="280" cy="324" r="23"/><circle cx="737" cy="324" r="23"/><circle cx="790" cy="324" r="23"/></g>
+  <g fill="#f4f6f7" stroke="#657782" stroke-width="3">
+    <rect x="371" y="226" width="127" height="54" rx="7"/>
+    <rect x="589" y="226" width="127" height="54" rx="7"/>
+  </g>
+  <path d="M245 164v88h122m134 0h84m135 0h44v54" stroke="#17677c" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#blue)"/>
+  <path d="M253 165v30h399v26" stroke="#915728" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#amber)"/>
+  <g font-family="system-ui, sans-serif" font-size="30" font-weight="650" fill="#263a45" text-anchor="middle">
+    <text x="210" y="64">25 kV AC</text><text x="520" y="64">No power</text><text x="816" y="64">3 kV DC</text>
+    <text x="434" y="264">Transformer</text><text x="652" y="264">Converter</text><text x="759" y="397">Traction motor</text>
+  </g>
+</svg>

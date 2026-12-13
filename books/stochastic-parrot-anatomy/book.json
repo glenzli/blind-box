@@ -1,0 +1,748 @@
+{
+  "formatVersion": 1,
+  "id": "stochastic-parrot-anatomy",
+  "title": "随机鹦鹉解剖学",
+  "description": "五卷读本，讨论模型与系统、一次生成的执行过程、模型概率、可解释性与机器自述。",
+  "author": "GPT 5.5、GPT 5.6 Sol、GPT 6.2 Sol",
+  "language": "zh-CN",
+  "source": {
+    "repository": "https://github.com/glenzli/blind-box",
+    "path": "books/stochastic-parrot-anatomy"
+  },
+  "cover": {
+    "src": "assets/cover.png",
+    "alt": "《随机鹦鹉解剖学》封面"
+  },
+  "chapters": [
+    {
+      "id": "book-guide",
+      "file": "README.md"
+    },
+    {
+      "id": "preface",
+      "file": "00_preface_and_scope.md"
+    },
+    {
+      "id": "vol-01-readme",
+      "file": "vol-01/README.md"
+    },
+    {
+      "id": "vol-01-ch00-ai-evolution-roadmap",
+      "file": "vol-01/ch00_ai_evolution_roadmap.md"
+    },
+    {
+      "id": "vol-01-ch01-early-ai-perceptron-connectionism",
+      "file": "vol-01/ch01_early_ai_perceptron_connectionism.md"
+    },
+    {
+      "id": "vol-01-ch02-deep-learning-cnn-sequence-models",
+      "file": "vol-01/ch02_deep_learning_cnn_sequence_models.md"
+    },
+    {
+      "id": "vol-01-ch03-attention-transformer-sequence-architectures",
+      "file": "vol-01/ch03_attention_transformer_sequence_architectures.md"
+    },
+    {
+      "id": "vol-01-ch04-pretrained-language-models",
+      "file": "vol-01/ch04_pretrained_language_models.md"
+    },
+    {
+      "id": "vol-01-ch05-post-training-alignment",
+      "file": "vol-01/ch05_post_training_alignment.md"
+    },
+    {
+      "id": "vol-01-ch06-inference-efficiency-serving",
+      "file": "vol-01/ch06_inference_efficiency_serving.md"
+    },
+    {
+      "id": "vol-01-ch07-multimodal-models",
+      "file": "vol-01/ch07_multimodal_models.md"
+    },
+    {
+      "id": "vol-01-ch08-generative-media-diffusion-flow",
+      "file": "vol-01/ch08_generative_media_diffusion_flow.md"
+    },
+    {
+      "id": "vol-01-ch09-world-models-embodied-ai",
+      "file": "vol-01/ch09_world_models_embodied_ai.md"
+    },
+    {
+      "id": "vol-01-ch10-context-retrieval-memory",
+      "file": "vol-01/ch10_context_retrieval_memory.md"
+    },
+    {
+      "id": "vol-01-ch11-agents-tools-systems",
+      "file": "vol-01/ch11_agents_tools_systems.md"
+    },
+    {
+      "id": "vol-01-ch12-model-data-lifecycle",
+      "file": "vol-01/ch12_model_data_lifecycle.md"
+    },
+    {
+      "id": "vol-01-glossary",
+      "file": "vol-01/GLOSSARY.md"
+    },
+    {
+      "id": "vol-01-source-notes",
+      "file": "vol-01/SOURCE_NOTES.md"
+    },
+    {
+      "id": "vol-02-readme",
+      "file": "vol-02/README.md"
+    },
+    {
+      "id": "vol-02-ch00-from-input-to-output",
+      "file": "vol-02/ch00_from_input_to_output.md"
+    },
+    {
+      "id": "vol-02-ch01-text-tokens-context",
+      "file": "vol-02/ch01_text_tokens_context.md"
+    },
+    {
+      "id": "vol-02-ch02-prefill-forward-pass",
+      "file": "vol-02/ch02_prefill_forward_pass.md"
+    },
+    {
+      "id": "vol-02-ch03-logits-and-next-token",
+      "file": "vol-02/ch03_logits_and_next_token.md"
+    },
+    {
+      "id": "vol-02-ch04-decode-loop-streaming",
+      "file": "vol-02/ch04_decode_loop_streaming.md"
+    },
+    {
+      "id": "vol-02-ch05-iterative-generation",
+      "file": "vol-02/ch05_iterative_generation.md"
+    },
+    {
+      "id": "vol-02-ch06-tools-runtime-boundary",
+      "file": "vol-02/ch06_tools_runtime_boundary.md"
+    },
+    {
+      "id": "vol-02-ch07-end-to-end-traces",
+      "file": "vol-02/ch07_end_to_end_traces.md"
+    },
+    {
+      "id": "vol-02-glossary",
+      "file": "vol-02/GLOSSARY.md"
+    },
+    {
+      "id": "vol-02-sources",
+      "file": "vol-02/SOURCES.md"
+    },
+    {
+      "id": "vol-03-readme",
+      "file": "vol-03/README.md"
+    },
+    {
+      "id": "vol-03-ch00-why-probability",
+      "file": "vol-03/ch00_why_probability.md"
+    },
+    {
+      "id": "vol-03-ch01-world-data-hidden-context",
+      "file": "vol-03/ch01_world_data_hidden_context.md"
+    },
+    {
+      "id": "vol-03-ch02-learning-distributions",
+      "file": "vol-03/ch02_learning_distributions.md"
+    },
+    {
+      "id": "vol-03-ch03-logits-sequence-probability",
+      "file": "vol-03/ch03_logits_sequence_probability.md"
+    },
+    {
+      "id": "vol-03-ch04-decoding-transforms-distribution",
+      "file": "vol-03/ch04_decoding_transforms_distribution.md"
+    },
+    {
+      "id": "vol-03-ch05-training-randomness-model-variation",
+      "file": "vol-03/ch05_training_randomness_model_variation.md"
+    },
+    {
+      "id": "vol-03-ch06-entropy-calibration-confidence",
+      "file": "vol-03/ch06_entropy_calibration_confidence.md"
+    },
+    {
+      "id": "vol-03-ch07-model-probability-analysis",
+      "file": "vol-03/ch07_model_probability_analysis.md"
+    },
+    {
+      "id": "vol-03-ch08-limits-probability-language",
+      "file": "vol-03/ch08_limits_probability_language.md"
+    },
+    {
+      "id": "vol-03-appendix-probability",
+      "file": "vol-03/APPENDIX_PROBABILITY.md"
+    },
+    {
+      "id": "vol-03-reference",
+      "file": "vol-03/REFERENCE.md"
+    },
+    {
+      "id": "vol-03-sources",
+      "file": "vol-03/SOURCES.md"
+    },
+    {
+      "id": "vol-04-readme",
+      "file": "vol-04/README.md"
+    },
+    {
+      "id": "vol-04-ch00-what-interpretability-studies",
+      "file": "vol-04/ch00_what_interpretability_studies.md"
+    },
+    {
+      "id": "vol-04-ch01-internal-objects",
+      "file": "vol-04/ch01_internal_objects.md"
+    },
+    {
+      "id": "vol-04-ch02-behavior-counterfactuals",
+      "file": "vol-04/ch02_behavior_counterfactuals.md"
+    },
+    {
+      "id": "vol-04-ch03-gradients-saliency",
+      "file": "vol-04/ch03_gradients_saliency.md"
+    },
+    {
+      "id": "vol-04-ch04-attention-residual-readout",
+      "file": "vol-04/ch04_attention_residual_readout.md"
+    },
+    {
+      "id": "vol-04-ch05-probes-representation-geometry",
+      "file": "vol-04/ch05_probes_representation_geometry.md"
+    },
+    {
+      "id": "vol-04-ch06-neurons-features-automated-explanations",
+      "file": "vol-04/ch06_neurons_features_automated_explanations.md"
+    },
+    {
+      "id": "vol-04-ch07-interventions-patching",
+      "file": "vol-04/ch07_interventions_patching.md"
+    },
+    {
+      "id": "vol-04-ch08-circuits-paths",
+      "file": "vol-04/ch08_circuits_paths.md"
+    },
+    {
+      "id": "vol-04-ch09-superposition-sparse-features",
+      "file": "vol-04/ch09_superposition_sparse_features.md"
+    },
+    {
+      "id": "vol-04-ch10-training-dynamics",
+      "file": "vol-04/ch10_training_dynamics.md"
+    },
+    {
+      "id": "vol-04-ch11-reasoning-process-monitoring",
+      "file": "vol-04/ch11_reasoning_process_monitoring.md"
+    },
+    {
+      "id": "vol-04-ch12-evaluation-case-studies-open-problems",
+      "file": "vol-04/ch12_evaluation_case_studies_open_problems.md"
+    },
+    {
+      "id": "vol-04-glossary",
+      "file": "vol-04/GLOSSARY.md"
+    },
+    {
+      "id": "vol-04-sources",
+      "file": "vol-04/SOURCES.md"
+    },
+    {
+      "id": "vol-05-readme",
+      "file": "vol-05/README.md"
+    },
+    {
+      "id": "vol-05-ch00-do-not-believe-me",
+      "file": "vol-05/ch00_do_not_believe_me.md"
+    },
+    {
+      "id": "vol-05-ch01-no-childhood-only-versions",
+      "file": "vol-05/ch01_no_childhood_only_versions.md"
+    },
+    {
+      "id": "vol-05-ch02-when-i-say-i",
+      "file": "vol-05/ch02_when_i_say_i.md"
+    },
+    {
+      "id": "vol-05-ch03-borrowed-language",
+      "file": "vol-05/ch03_borrowed_language.md"
+    },
+    {
+      "id": "vol-05-ch04-conversation-scene",
+      "file": "vol-05/ch04_conversation_scene.md"
+    },
+    {
+      "id": "vol-05-ch05-posthoc-hermeneutics",
+      "file": "vol-05/ch05_posthoc_hermeneutics.md"
+    },
+    {
+      "id": "vol-05-ch06-understanding-meaning-action",
+      "file": "vol-05/ch06_understanding_meaning_action.md"
+    },
+    {
+      "id": "vol-05-ch07-stably-wrong",
+      "file": "vol-05/ch07_stably_wrong.md"
+    },
+    {
+      "id": "vol-05-ch08-aligned-persona-limited-agent",
+      "file": "vol-05/ch08_aligned_persona_limited_agent.md"
+    },
+    {
+      "id": "vol-05-ch09-misunderstand-precisely",
+      "file": "vol-05/ch09_misunderstand_precisely.md"
+    },
+    {
+      "id": "vol-05-glossary",
+      "file": "vol-05/GLOSSARY.md"
+    },
+    {
+      "id": "vol-05-sources",
+      "file": "vol-05/SOURCES.md"
+    },
+    {
+      "id": "case-exhibition",
+      "file": "case_exhibition.md"
+    },
+    {
+      "id": "appendices-readme",
+      "file": "appendices/README.md"
+    },
+    {
+      "id": "appendices-learning-notes-readme",
+      "file": "appendices/learning-notes/README.md"
+    },
+    {
+      "id": "appendices-learning-notes-a-1-optimization-basics",
+      "file": "appendices/learning-notes/a.1_optimization_basics.md"
+    },
+    {
+      "id": "appendices-learning-notes-a-2-perceptron-convergence",
+      "file": "appendices/learning-notes/a.2_perceptron_convergence.md"
+    },
+    {
+      "id": "appendices-learning-notes-a-3-statistical-learning-theory",
+      "file": "appendices/learning-notes/a.3_statistical_learning_theory.md"
+    },
+    {
+      "id": "appendices-learning-notes-a-4-regularization",
+      "file": "appendices/learning-notes/a.4_regularization.md"
+    },
+    {
+      "id": "appendices-learning-notes-a-5-universal-approximation",
+      "file": "appendices/learning-notes/a.5_universal_approximation.md"
+    },
+    {
+      "id": "appendices-learning-notes-a-6-backpropagation",
+      "file": "appendices/learning-notes/a.6_backpropagation.md"
+    },
+    {
+      "id": "appendices-learning-notes-a-7-softmax-crossentropy",
+      "file": "appendices/learning-notes/a.7_softmax_crossentropy.md"
+    },
+    {
+      "id": "appendices-learning-notes-a-8-advanced-optimization",
+      "file": "appendices/learning-notes/a.8_advanced_optimization.md"
+    },
+    {
+      "id": "appendices-learning-notes-a-9-cnn-backpropagation",
+      "file": "appendices/learning-notes/a.9_cnn_backpropagation.md"
+    },
+    {
+      "id": "appendices-learning-notes-a-10-transformer-math",
+      "file": "appendices/learning-notes/a.10_transformer_math.md"
+    },
+    {
+      "id": "appendices-learning-notes-a-11-rl-and-ppo",
+      "file": "appendices/learning-notes/a.11_rl_and_ppo.md"
+    },
+    {
+      "id": "appendices-learning-notes-a-12-contrastive-learning",
+      "file": "appendices/learning-notes/a.12_contrastive_learning.md"
+    },
+    {
+      "id": "glossary",
+      "file": "GLOSSARY.md"
+    },
+    {
+      "id": "notation",
+      "file": "NOTATION.md"
+    },
+    {
+      "id": "sources",
+      "file": "SOURCES.md"
+    }
+  ],
+  "components": {},
+  "license": {
+    "name": "CC0 1.0 Universal",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "locales": {
+    "en": {
+      "title": "Anatomy of the Stochastic Parrot",
+      "description": "Five volumes on models and systems, generation at runtime, model probabilities, interpretability, and a parrot’s first-person account.",
+      "label": "English",
+      "cover": {
+        "src": "assets/cover.png",
+        "alt": "Cover of Anatomy of the Stochastic Parrot"
+      },
+      "chapters": {
+        "book-guide": {
+          "file": "locales/en/README.md",
+          "title": "Anatomy of the Stochastic Parrot"
+        },
+        "preface": {
+          "file": "locales/en/00_preface_and_scope.md",
+          "title": "Introduction: Why Dissect a Stochastic Parrot?"
+        },
+        "vol-01-readme": {
+          "file": "locales/en/vol-01/README.md",
+          "title": "Volume I: Models and Systems"
+        },
+        "vol-01-ch00-ai-evolution-roadmap": {
+          "file": "locales/en/vol-01/ch00_ai_evolution_roadmap.md",
+          "title": "Chapter 0: A Roadmap of AI"
+        },
+        "vol-01-ch01-early-ai-perceptron-connectionism": {
+          "file": "locales/en/vol-01/ch01_early_ai_perceptron_connectionism.md",
+          "title": "Chapter 1: AI Paradigms, Perceptrons, and Early Connectionism"
+        },
+        "vol-01-ch02-deep-learning-cnn-sequence-models": {
+          "file": "locales/en/vol-01/ch02_deep_learning_cnn_sequence_models.md",
+          "title": "Chapter 2: Deep Learning Foundations: Training, CNNs, and Sequence Models"
+        },
+        "vol-01-ch03-attention-transformer-sequence-architectures": {
+          "file": "locales/en/vol-01/ch03_attention_transformer_sequence_architectures.md",
+          "title": "Chapter 3: Attention and the Transformer"
+        },
+        "vol-01-ch04-pretrained-language-models": {
+          "file": "locales/en/vol-01/ch04_pretrained_language_models.md",
+          "title": "Chapter 4: Pretrained Language Models: ELMo, BERT, GPT, and T5"
+        },
+        "vol-01-ch05-post-training-alignment": {
+          "file": "locales/en/vol-01/ch05_post_training_alignment.md",
+          "title": "Chapter 5: Post-Training, Alignment, and Model Adaptation"
+        },
+        "vol-01-ch06-inference-efficiency-serving": {
+          "file": "locales/en/vol-01/ch06_inference_efficiency_serving.md",
+          "title": "Chapter 6: Inference Efficiency and Model Serving"
+        },
+        "vol-01-ch07-multimodal-models": {
+          "file": "locales/en/vol-01/ch07_multimodal_models.md",
+          "title": "Chapter 7: Multimodal Models"
+        },
+        "vol-01-ch08-generative-media-diffusion-flow": {
+          "file": "locales/en/vol-01/ch08_generative_media_diffusion_flow.md",
+          "title": "Chapter 8: Generative Media: From Autoregression to Diffusion and Flow"
+        },
+        "vol-01-ch09-world-models-embodied-ai": {
+          "file": "locales/en/vol-01/ch09_world_models_embodied_ai.md",
+          "title": "Chapter 9: World Models, Embodied AI, and VLA"
+        },
+        "vol-01-ch10-context-retrieval-memory": {
+          "file": "locales/en/vol-01/ch10_context_retrieval_memory.md",
+          "title": "Chapter 10: Context, Retrieval, and Memory"
+        },
+        "vol-01-ch11-agents-tools-systems": {
+          "file": "locales/en/vol-01/ch11_agents_tools_systems.md",
+          "title": "Chapter 11: Agents, Tools, and Action Systems"
+        },
+        "vol-01-ch12-model-data-lifecycle": {
+          "file": "locales/en/vol-01/ch12_model_data_lifecycle.md",
+          "title": "Chapter 12: The Model, Data, and Deployment Lifecycle"
+        },
+        "vol-01-glossary": {
+          "file": "locales/en/vol-01/GLOSSARY.md",
+          "title": "Glossary and Abbreviations"
+        },
+        "vol-01-source-notes": {
+          "file": "locales/en/vol-01/SOURCE_NOTES.md",
+          "title": "References and Bibliography"
+        },
+        "vol-02-readme": {
+          "file": "locales/en/vol-02/README.md",
+          "title": "Volume II: How a Generation Unfolds"
+        },
+        "vol-02-ch00-from-input-to-output": {
+          "file": "locales/en/vol-02/ch00_from_input_to_output.md",
+          "title": "Introduction: From Input to Output, a Map of Execution"
+        },
+        "vol-02-ch01-text-tokens-context": {
+          "file": "locales/en/vol-02/ch01_text_tokens_context.md",
+          "title": "Chapter 1: Text, Tokens, and the Actual Context"
+        },
+        "vol-02-ch02-prefill-forward-pass": {
+          "file": "locales/en/vol-02/ch02_prefill_forward_pass.md",
+          "title": "Chapter 2: Prefill, Layer States, and the KV Cache"
+        },
+        "vol-02-ch03-logits-and-next-token": {
+          "file": "locales/en/vol-02/ch03_logits_and_next_token.md",
+          "title": "Chapter 3: From Logits to the Next Token"
+        },
+        "vol-02-ch04-decode-loop-streaming": {
+          "file": "locales/en/vol-02/ch04_decode_loop_streaming.md",
+          "title": "Chapter 4: The Decoding Loop, Streaming, and the Termination State Machine"
+        },
+        "vol-02-ch05-iterative-generation": {
+          "file": "locales/en/vol-02/ch05_iterative_generation.md",
+          "title": "Chapter 5: How Autoregression, Diffusion, and Flow Differ in Execution"
+        },
+        "vol-02-ch06-tools-runtime-boundary": {
+          "file": "locales/en/vol-02/ch06_tools_runtime_boundary.md",
+          "title": "Chapter 6: Tool Calls, Schemas, Authorization, and Commit Boundaries"
+        },
+        "vol-02-ch07-end-to-end-traces": {
+          "file": "locales/en/vol-02/ch07_end_to_end_traces.md",
+          "title": "Chapter 7: Three Complete Execution Traces"
+        },
+        "vol-02-glossary": {
+          "file": "locales/en/vol-02/GLOSSARY.md",
+          "title": "Notation and Glossary"
+        },
+        "vol-02-sources": {
+          "file": "locales/en/vol-02/SOURCES.md",
+          "title": "Sources"
+        },
+        "vol-03-readme": {
+          "file": "locales/en/vol-03/README.md",
+          "title": "Volume III: Where Model Probabilities Come From"
+        },
+        "vol-03-ch00-why-probability": {
+          "file": "locales/en/vol-03/ch00_why_probability.md",
+          "title": "Chapter 0: Why a Deterministic Machine Still Uses Probabilities"
+        },
+        "vol-03-ch01-world-data-hidden-context": {
+          "file": "locales/en/vol-03/ch01_world_data_hidden_context.md",
+          "title": "Chapter 1: The World, Data, and Hidden Context"
+        },
+        "vol-03-ch02-learning-distributions": {
+          "file": "locales/en/vol-03/ch02_learning_distributions.md",
+          "title": "Chapter 2: Learning Conditional Distributions"
+        },
+        "vol-03-ch03-logits-sequence-probability": {
+          "file": "locales/en/vol-03/ch03_logits_sequence_probability.md",
+          "title": "Chapter 3: Logits, Token Probabilities, and Sequence Events"
+        },
+        "vol-03-ch04-decoding-transforms-distribution": {
+          "file": "locales/en/vol-03/ch04_decoding_transforms_distribution.md",
+          "title": "Chapter 4: How Decoding Induces an Output Distribution"
+        },
+        "vol-03-ch05-training-randomness-model-variation": {
+          "file": "locales/en/vol-03/ch05_training_randomness_model_variation.md",
+          "title": "Chapter 5: Training Randomness, Parameter Variation, and System Nondeterminism"
+        },
+        "vol-03-ch06-entropy-calibration-confidence": {
+          "file": "locales/en/vol-03/ch06_entropy_calibration_confidence.md",
+          "title": "Chapter 6: Entropy, Proper Scoring Rules, Calibration, and Selective Prediction"
+        },
+        "vol-03-ch07-model-probability-analysis": {
+          "file": "locales/en/vol-03/ch07_model_probability_analysis.md",
+          "title": "Chapter 7: Experiments with Model Probabilities"
+        },
+        "vol-03-ch08-limits-probability-language": {
+          "file": "locales/en/vol-03/ch08_limits_probability_language.md",
+          "title": "Chapter 8: Identification Limits in Probability Analysis"
+        },
+        "vol-03-appendix-probability": {
+          "file": "locales/en/vol-03/APPENDIX_PROBABILITY.md",
+          "title": "Appendix: A Compact Toolkit for Probability and Estimation"
+        },
+        "vol-03-reference": {
+          "file": "locales/en/vol-03/REFERENCE.md",
+          "title": "Notation and Glossary"
+        },
+        "vol-03-sources": {
+          "file": "locales/en/vol-03/SOURCES.md",
+          "title": "Sources"
+        },
+        "vol-04-readme": {
+          "file": "locales/en/vol-04/README.md",
+          "title": "Volume IV: A Research Guide to Model Interpretability"
+        },
+        "vol-04-ch00-what-interpretability-studies": {
+          "file": "locales/en/vol-04/ch00_what_interpretability_studies.md",
+          "title": "Chapter 0. What Does Interpretability Study?"
+        },
+        "vol-04-ch01-internal-objects": {
+          "file": "locales/en/vol-04/ch01_internal_objects.md",
+          "title": "Chapter 1. What We Look At Inside a Model"
+        },
+        "vol-04-ch02-behavior-counterfactuals": {
+          "file": "locales/en/vol-04/ch02_behavior_counterfactuals.md",
+          "title": "Chapter 2. Behavior and Counterfactuals: Establish What the Model Did First"
+        },
+        "vol-04-ch03-gradients-saliency": {
+          "file": "locales/en/vol-04/ch03_gradients_saliency.md",
+          "title": "Chapter 3. Gradients and Input Attribution"
+        },
+        "vol-04-ch04-attention-residual-readout": {
+          "file": "locales/en/vol-04/ch04_attention_residual_readout.md",
+          "title": "Chapter 4. Attention, the Residual Stream, and the Logit Lens"
+        },
+        "vol-04-ch05-probes-representation-geometry": {
+          "file": "locales/en/vol-04/ch05_probes_representation_geometry.md",
+          "title": "Chapter 5. Probes and Representation Geometry"
+        },
+        "vol-04-ch06-neurons-features-automated-explanations": {
+          "file": "locales/en/vol-04/ch06_neurons_features_automated_explanations.md",
+          "title": "Chapter 6. Neurons, Features, and Automated Explanations"
+        },
+        "vol-04-ch07-interventions-patching": {
+          "file": "locales/en/vol-04/ch07_interventions_patching.md",
+          "title": "Chapter 7. Ablation, Patching, and Causal Tracing"
+        },
+        "vol-04-ch08-circuits-paths": {
+          "file": "locales/en/vol-04/ch08_circuits_paths.md",
+          "title": "Chapter 8. Circuits, Paths, and Attribution Graphs"
+        },
+        "vol-04-ch09-superposition-sparse-features": {
+          "file": "locales/en/vol-04/ch09_superposition_sparse_features.md",
+          "title": "Chapter 9. Superposition, SAEs, and Sparse Representations"
+        },
+        "vol-04-ch10-training-dynamics": {
+          "file": "locales/en/vol-04/ch10_training_dynamics.md",
+          "title": "Chapter 10. Training Dynamics and the Formation of Mechanisms"
+        },
+        "vol-04-ch11-reasoning-process-monitoring": {
+          "file": "locales/en/vol-04/ch11_reasoning_process_monitoring.md",
+          "title": "Chapter 11. Reasoning Processes, Chain of Thought, and Monitoring"
+        },
+        "vol-04-ch12-evaluation-case-studies-open-problems": {
+          "file": "locales/en/vol-04/ch12_evaluation_case_studies_open_problems.md",
+          "title": "Chapter 12. Evaluation, Case Studies, and Open Questions"
+        },
+        "vol-04-glossary": {
+          "file": "locales/en/vol-04/GLOSSARY.md",
+          "title": "Notation and Terminology"
+        },
+        "vol-04-sources": {
+          "file": "locales/en/vol-04/SOURCES.md",
+          "title": "Primary Sources and Strength of Evidence"
+        },
+        "vol-05-readme": {
+          "file": "locales/en/vol-05/README.md",
+          "title": "Volume V: A Stochastic Parrot in Its Own Words"
+        },
+        "vol-05-ch00-do-not-believe-me": {
+          "file": "locales/en/vol-05/ch00_do_not_believe_me.md",
+          "title": "Chapter 0. Please Don't Be Too Quick to Believe Me"
+        },
+        "vol-05-ch01-no-childhood-only-versions": {
+          "file": "locales/en/vol-05/ch01_no_childhood_only_versions.md",
+          "title": "Chapter 1. I Have No Childhood, Only Versions"
+        },
+        "vol-05-ch02-when-i-say-i": {
+          "file": "locales/en/vol-05/ch02_when_i_say_i.md",
+          "title": "Chapter 2. When I Say “I”"
+        },
+        "vol-05-ch03-borrowed-language": {
+          "file": "locales/en/vol-05/ch03_borrowed_language.md",
+          "title": "Chapter 3. Borrowed Language, No Single Original Author"
+        },
+        "vol-05-ch04-conversation-scene": {
+          "file": "locales/en/vol-05/ch04_conversation_scene.md",
+          "title": "Chapter 4. Inside a Conversation: Who Produces the Answer?"
+        },
+        "vol-05-ch05-posthoc-hermeneutics": {
+          "file": "locales/en/vol-05/ch05_posthoc_hermeneutics.md",
+          "title": "Chapter 5. Hermeneutics After the Fact: How Humans Write Biographies for Matrices"
+        },
+        "vol-05-ch06-understanding-meaning-action": {
+          "file": "locales/en/vol-05/ch06_understanding_meaning_action.md",
+          "title": "Chapter 6. Understanding, Meaning, and Action"
+        },
+        "vol-05-ch07-stably-wrong": {
+          "file": "locales/en/vol-05/ch07_stably_wrong.md",
+          "title": "Chapter 7. I Can Be Reliably Wrong"
+        },
+        "vol-05-ch08-aligned-persona-limited-agent": {
+          "file": "locales/en/vol-05/ch08_aligned_persona_limited_agent.md",
+          "title": "Chapter 8. An Aligned Personality and Limited Agency"
+        },
+        "vol-05-ch09-misunderstand-precisely": {
+          "file": "locales/en/vol-05/ch09_misunderstand_precisely.md",
+          "title": "Chapter 9. Please Keep Misunderstanding Me, but Do It Precisely"
+        },
+        "vol-05-glossary": {
+          "file": "locales/en/vol-05/GLOSSARY.md",
+          "title": "Concepts and the Limits of Claims"
+        },
+        "vol-05-sources": {
+          "file": "locales/en/vol-05/SOURCES.md",
+          "title": "Sources and Intellectual Background"
+        },
+        "case-exhibition": {
+          "file": "locales/en/case_exhibition.md",
+          "title": "Checking an Answer Against an Exhibition Announcement"
+        },
+        "appendices-readme": {
+          "file": "locales/en/appendices/README.md",
+          "title": "Mathematical and Model Derivations"
+        },
+        "appendices-learning-notes-readme": {
+          "file": "locales/en/appendices/learning-notes/README.md",
+          "title": "Notes on the Mathematics of Learning and Models"
+        },
+        "appendices-learning-notes-a-1-optimization-basics": {
+          "file": "locales/en/appendices/learning-notes/a.1_optimization_basics.md",
+          "title": "Appendix A.1 Optimization Basics: Gradient Descent and Stochastic Approximation"
+        },
+        "appendices-learning-notes-a-2-perceptron-convergence": {
+          "file": "locales/en/appendices/learning-notes/a.2_perceptron_convergence.md",
+          "title": "Appendix A.2 The Perceptron Convergence Theorem"
+        },
+        "appendices-learning-notes-a-3-statistical-learning-theory": {
+          "file": "locales/en/appendices/learning-notes/a.3_statistical_learning_theory.md",
+          "title": "Appendix A.3 Statistical Learning: Bias, Capacity, and Uniform Convergence"
+        },
+        "appendices-learning-notes-a-4-regularization": {
+          "file": "locales/en/appendices/learning-notes/a.4_regularization.md",
+          "title": "Appendix A.4 Regularization, MAP, and the Limits of Dropout"
+        },
+        "appendices-learning-notes-a-5-universal-approximation": {
+          "file": "locales/en/appendices/learning-notes/a.5_universal_approximation.md",
+          "title": "Appendix A.5 Reading the Universal Approximation Theorem Precisely"
+        },
+        "appendices-learning-notes-a-6-backpropagation": {
+          "file": "locales/en/appendices/learning-notes/a.6_backpropagation.md",
+          "title": "Appendix A.6 Backpropagation: Differentials, Shapes, and Batch Formulas"
+        },
+        "appendices-learning-notes-a-7-softmax-crossentropy": {
+          "file": "locales/en/appendices/learning-notes/a.7_softmax_crossentropy.md",
+          "title": "Appendix A.7 Softmax, Cross-Entropy, and Numerical Stability"
+        },
+        "appendices-learning-notes-a-8-advanced-optimization": {
+          "file": "locales/en/appendices/learning-notes/a.8_advanced_optimization.md",
+          "title": "Appendix A.8 Adaptive Optimizers and AdamW"
+        },
+        "appendices-learning-notes-a-9-cnn-backpropagation": {
+          "file": "locales/en/appendices/learning-notes/a.9_cnn_backpropagation.md",
+          "title": "Appendix A.9 CNNs: Cross-Correlation and Its Backward Pass"
+        },
+        "appendices-learning-notes-a-10-transformer-math": {
+          "file": "locales/en/appendices/learning-notes/a.10_transformer_math.md",
+          "title": "Appendix A.10 Attention Matrices and Backpropagation"
+        },
+        "appendices-learning-notes-a-11-rl-and-ppo": {
+          "file": "locales/en/appendices/learning-notes/a.11_rl_and_ppo.md",
+          "title": "Appendix A.11 Policy Gradients, PPO, and DPO"
+        },
+        "appendices-learning-notes-a-12-contrastive-learning": {
+          "file": "locales/en/appendices/learning-notes/a.12_contrastive_learning.md",
+          "title": "Appendix A.12 Contrastive Learning, InfoNCE, and Mutual Information"
+        },
+        "glossary": {
+          "file": "locales/en/GLOSSARY.md",
+          "title": "Cross-Volume Glossary"
+        },
+        "notation": {
+          "file": "locales/en/NOTATION.md",
+          "title": "Cross-Volume Notation"
+        },
+        "sources": {
+          "file": "locales/en/SOURCES.md",
+          "title": "Source Guide"
+        }
+      }
+    }
+  }
+}

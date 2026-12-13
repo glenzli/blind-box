@@ -1,0 +1,60 @@
+<svg xml:lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 424" role="img" aria-labelledby="title description">
+  <title id="title">Cutaway of regenerative braking on a YC1</title>
+  <desc id="description">As the train slows, its wheels turn the traction motor so it generates electricity. If the roof battery can accept a charge, some of that energy reaches it through the converter and cables.</desc>
+  <defs>
+    <linearGradient id="body" x2="0" y2="1">
+      <stop stop-color="#f8fafb"/><stop offset="1" stop-color="#bbc5cb"/>
+    </linearGradient>
+    <marker id="power" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="19" markerHeight="19" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M1 1l10 5-10 5z" fill="#08677e"/>
+    </marker>
+  </defs>
+  <rect width="920" height="424" fill="#fbfcfd"/>
+  <path d="M56 342H864" stroke="#697680" stroke-width="4"/>
+  <path d="M72 352h778" stroke="#d0d7dd" stroke-width="7" stroke-dasharray="16 11"/>
+  <path d="M108 300h704" stroke="#717e86" stroke-width="17"/>
+  <path d="M103 170q0-35 43-35h608q43 0 51 31v123H103z" fill="url(#body)" stroke="#636f78" stroke-width="3"/>
+  <path d="M754 135q43 0 51 31v123h-47v-86h-13v-55z" fill="#28353e"/>
+  <path d="M756 167h35v54h-35z" fill="#768e9b"/>
+  <circle cx="789" cy="260" r="7" fill="#edf0e8"/>
+  <g fill="#435964" stroke="#edf0f2" stroke-width="3">
+    <rect x="114" y="179" width="51" height="42" rx="3"/>
+    <rect x="237" y="179" width="52" height="42" rx="3"/>
+    <rect x="303" y="179" width="52" height="42" rx="3"/>
+    <rect x="467" y="179" width="52" height="42" rx="3"/>
+    <rect x="534" y="179" width="51" height="42" rx="3"/>
+    <rect x="687" y="179" width="46" height="42" rx="3"/>
+  </g>
+  <g fill="#c37747" stroke="#874620" stroke-width="2">
+    <rect x="177" y="161" width="51" height="125" rx="3"/>
+    <rect x="370" y="161" width="51" height="125" rx="3"/>
+    <rect x="620" y="161" width="51" height="125" rx="3"/>
+  </g>
+  <path d="M202 161v125m193-125v125m250-125v125" stroke="#874620" stroke-width="2"/>
+  <path d="M190 180v42m24-42v42m169-42v42m24-42v42m226-42v42m24-42v42" stroke="#334a58" stroke-width="9" stroke-linecap="round"/>
+  <g fill="#35444d" stroke="#232f37" stroke-width="3">
+    <circle cx="141" cy="317" r="23"/><circle cx="208" cy="317" r="23"/>
+    <circle cx="668" cy="317" r="23"/><circle cx="735" cy="317" r="23"/>
+  </g>
+  <path d="M735 317h-38" stroke="#bd966e" stroke-width="8"/>
+  <circle cx="735" cy="317" r="9" fill="#bd966e"/>
+  <circle cx="697" cy="317" r="16" fill="#9b6f48" stroke="#5e4835" stroke-width="3"/>
+  <g fill="#e2eaf0" stroke="#425762" stroke-width="3">
+    <rect x="495" y="303" width="107" height="29" rx="4"/>
+    <rect x="598" y="103" width="117" height="33" rx="4"/>
+  </g>
+  <path d="M609 115h94" stroke="#b0c6cf" stroke-width="9" stroke-linecap="round"/>
+  <path d="M609 115h56" stroke="#08677e" stroke-width="9" stroke-linecap="round"/>
+  <g fill="none" stroke="#08677e" stroke-width="5" stroke-linejoin="round" marker-end="url(#power)">
+    <path d="M680 317h-74"/>
+    <path d="M534 303v-16q0-15 15-15h32V143q0-22 13-22"/>
+  </g>
+  <g fill="none" stroke="#697680" stroke-width="2">
+    <path d="M658 100V71"/><path d="M527 334l-31 43"/>
+    <path d="M694 334l-35 43"/><path d="M739 337l34 40"/>
+  </g>
+  <g fill="#23313a" font-family="system-ui, sans-serif" font-size="34" font-weight="650" text-anchor="middle">
+    <text x="658" y="58">Roof battery</text><text x="486" y="411">Converter</text>
+    <text x="642" y="411">Traction motor</text><text x="805" y="411">Wheel</text>
+  </g>
+</svg>

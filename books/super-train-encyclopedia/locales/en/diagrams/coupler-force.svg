@@ -1,0 +1,68 @@
+<svg xml:lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">The front car moves, the coupler pulls tight, and the next car follows</title>
+  <desc id="desc">Three moments from left to right show the front car moving first, then the coupler taking up the slack, and finally the next car being pulled along. A small spring at the lower right shows the cushioning gear near the coupler.</desc>
+  <defs>
+    <marker id="timeArrow" viewBox="0 0 18 18" refX="16" refY="9" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M2 2 16 9 2 16Z" fill="#637588"/>
+    </marker>
+    <marker id="moveArrow" viewBox="0 0 18 18" refX="16" refY="9" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M2 2 16 9 2 16Z" fill="#c76857"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="675" rx="34" fill="#fff9ed"/>
+  <rect x="42" y="74" width="335" height="515" rx="31" fill="#f7efdf" stroke="#d7cbb7" stroke-width="5"/>
+  <rect x="433" y="74" width="335" height="515" rx="31" fill="#eef4f3" stroke="#c7d8d3" stroke-width="5"/>
+  <rect x="824" y="74" width="335" height="515" rx="31" fill="#edf3f7" stroke="#c9d6df" stroke-width="5"/>
+  <path d="M386 330H421M777 330H812" fill="none" stroke="#637588" stroke-width="5" stroke-linecap="round" marker-end="url(#timeArrow)"/>
+
+  <!-- 每一格都是同一列短车，前车在右。 -->
+  <g stroke="#25364a" stroke-width="7">
+    <rect x="67" y="232" width="128" height="134" rx="22" fill="#75aebe"/>
+    <path d="M234 366V232H316Q341 232 352 255L368 366Z" fill="#d98779"/>
+    <rect x="458" y="232" width="128" height="134" rx="22" fill="#75aebe"/>
+    <path d="M625 366V232H707Q732 232 743 255L759 366Z" fill="#d98779"/>
+    <rect x="849" y="232" width="128" height="134" rx="22" fill="#75aebe"/>
+    <path d="M1016 366V232H1098Q1123 232 1134 255L1150 366Z" fill="#d98779"/>
+  </g>
+  <g fill="#d9edf4" stroke="#25364a" stroke-width="5">
+    <rect x="91" y="258" width="80" height="54" rx="12"/><path d="M258 258H316L339 312H258Z"/>
+    <rect x="482" y="258" width="80" height="54" rx="12"/><path d="M649 258H707L730 312H649Z"/>
+    <rect x="873" y="258" width="80" height="54" rx="12"/><path d="M1040 258H1098L1121 312H1040Z"/>
+  </g>
+  <g fill="#52687c" stroke="#25364a" stroke-width="6">
+    <circle cx="103" cy="383" r="32"/><circle cx="162" cy="383" r="32"/><circle cx="274" cy="383" r="32"/><circle cx="337" cy="383" r="32"/>
+    <circle cx="494" cy="383" r="32"/><circle cx="553" cy="383" r="32"/><circle cx="665" cy="383" r="32"/><circle cx="728" cy="383" r="32"/>
+    <circle cx="885" cy="383" r="32"/><circle cx="944" cy="383" r="32"/><circle cx="1056" cy="383" r="32"/><circle cx="1119" cy="383" r="32"/>
+  </g>
+
+  <!-- 时刻一：车钩仍松，只有前车先动。 -->
+  <path d="M195 323C206 307 217 339 234 323" fill="none" stroke="#448cad" stroke-width="7" stroke-linecap="round"/>
+  <path d="M255 184H349" fill="none" stroke="#c76857" stroke-width="6" stroke-linecap="round" marker-end="url(#moveArrow)"/>
+
+  <!-- 时刻二：车钩变直并受拉。 -->
+  <path d="M586 323H625" fill="none" stroke="#448cad" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="606" cy="323" r="9" fill="#e9c66f" stroke="#25364a" stroke-width="4"/>
+  <path d="M579 196H638" fill="none" stroke="#448cad" stroke-width="5" stroke-linecap="round"/>
+  <path d="M579 196 594 186M579 196 594 206M638 196 623 186M638 196 623 206" fill="none" stroke="#448cad" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- 时刻三：两节车一起向右。 -->
+  <path d="M977 323H1016" fill="none" stroke="#448cad" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="997" cy="323" r="9" fill="#e9c66f" stroke="#25364a" stroke-width="4"/>
+  <g fill="none" stroke="#c76857" stroke-width="6" stroke-linecap="round" marker-end="url(#moveArrow)">
+    <path d="M858 184H950"/><path d="M1027 184H1120"/>
+  </g>
+
+  <g font-family="system-ui, sans-serif" font-size="32" font-weight="800" text-anchor="middle" fill="#25364a">
+    <text x="210" y="130">Front car moves</text>
+    <text x="601" y="130">Coupler pulls tight</text>
+    <text x="992" y="130">Next car follows</text>
+  </g>
+
+  <!-- 小角标：缓冲弹簧，不再增加主叙事。 -->
+  <g transform="translate(945 469)">
+    <rect width="167" height="76" rx="22" fill="#fff" stroke="#c9d6df" stroke-width="4"/>
+    <path d="M21 38H42L54 20 70 56 86 20 102 56 115 38H145" fill="none" stroke="#d4a959" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M73 434H355M464 434H746M855 434H1137" stroke="#637588" stroke-width="15" stroke-linecap="round"/>
+</svg>

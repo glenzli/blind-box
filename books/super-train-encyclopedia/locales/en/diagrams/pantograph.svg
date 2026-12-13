@@ -1,0 +1,28 @@
+<svg xml:lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">The pantograph strip touches the overhead wire</title>
+  <desc id="desc">From the side, two arms cross at a pivot. Short links support a blue strip against the horizontal wire. Small arrows show the upward force and the train moving right.</desc>
+  <defs>
+    <marker id="upArrow" viewBox="0 0 28 28" refX="26" refY="14" markerWidth="28" markerHeight="28" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M2 2 26 14 2 26Z" fill="#3b82c4"/>
+    </marker>
+    <marker id="motionArrow" viewBox="0 0 28 28" refX="26" refY="14" markerWidth="28" markerHeight="28" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M2 2 26 14 2 26Z" fill="#d95d4f"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="675" rx="34" fill="#fff9ed"/>
+  <text x="70" y="79" font-family="system-ui, sans-serif" font-size="34" font-weight="750" fill="#25364a">Strip meets wire</text>
+
+  <path d="M70 125h1060" stroke="#25364a" stroke-width="12" stroke-linecap="round"/>
+  <path d="M470 125h260" stroke="#4f9bd8" stroke-width="22" stroke-linecap="round"/>
+  <path d="M500 158v-33M700 158v-33" stroke="#25364a" stroke-width="13" stroke-linecap="round"/>
+  <path d="M350 480 700 158M850 480 500 158" fill="none" stroke="#25364a" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="600" cy="250" r="19" fill="#ffd166" stroke="#25364a" stroke-width="8"/>
+  <circle cx="350" cy="480" r="23" fill="#ffd166" stroke="#25364a" stroke-width="8"/>
+  <circle cx="850" cy="480" r="23" fill="#ffd166" stroke="#25364a" stroke-width="8"/>
+  <path d="M300 472V285" stroke="#3b82c4" stroke-width="9" stroke-linecap="round" marker-end="url(#upArrow)"/>
+  <path d="M900 345h180" stroke="#d95d4f" stroke-width="9" stroke-linecap="round" marker-end="url(#motionArrow)"/>
+
+  <path d="M135 500h930c44 0 80 36 80 80v48H55v-48c0-44 36-80 80-80Z" fill="#ef6a5b" stroke="#25364a" stroke-width="11"/>
+  <path d="M148 535h255v63H116v-31c0-18 14-32 32-32Zm649 0h255c18 0 32 14 32 32v31H797Z" fill="#dff2fb" stroke="#25364a" stroke-width="7"/>
+  <path d="M300 480h600" stroke="#25364a" stroke-width="12" stroke-linecap="round"/>
+</svg>

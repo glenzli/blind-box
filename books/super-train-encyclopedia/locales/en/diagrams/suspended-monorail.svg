@@ -1,0 +1,28 @@
+<svg xml:lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">A hanging monorail has its wheels overhead</title>
+  <desc id="desc">The beam is a box with a slot underneath. The running wheels roll on surfaces inside the beam. A hanger reaches through the slot to hold the car below the track.</desc>
+  <rect width="1200" height="675" rx="34" fill="#fff9ed"/>
+
+  <!-- 箱形轨道梁，中央底部明确留出开口。 -->
+  <path d="M125 35H1075V292H670V230H530V292H125Z" fill="#b9c4cd" stroke="#25364a" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M205 96H995V226H670V178H530V226H205Z" fill="#fff9ed" stroke="#25364a" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M225 222H520M680 222H975" stroke="#667687" stroke-width="22" stroke-linecap="round"/>
+
+  <!-- 轮子留在梁内，吊架只从开口穿过。 -->
+  <g fill="#465d73" stroke="#25364a" stroke-width="9">
+    <circle cx="420" cy="166" r="58"/><circle cx="780" cy="166" r="58"/>
+    <circle cx="520" cy="122" r="36"/><circle cx="680" cy="122" r="36"/>
+  </g>
+  <g fill="#ffd166" stroke="#25364a" stroke-width="7">
+    <circle cx="420" cy="166" r="18"/><circle cx="780" cy="166" r="18"/>
+    <circle cx="520" cy="122" r="13"/><circle cx="680" cy="122" r="13"/>
+  </g>
+  <path d="M560 145H640V385H560Z" fill="#55b68b" stroke="#25364a" stroke-width="10"/>
+  <path d="M545 293H655" stroke="#3e9a78" stroke-width="8" stroke-linecap="round" stroke-dasharray="12 12"/>
+  <text x="755" y="340" font-family="sans-serif" font-size="34" font-weight="700" text-anchor="middle" fill="#25364a">Slot underneath</text>
+
+  <path d="M408 365H792L866 448V582Q866 675 773 675H427Q334 675 334 582V448Z" fill="#ef6a5b" stroke="#25364a" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M428 421H772L809 465H391Z" fill="#dff2fb" stroke="#25364a" stroke-width="8"/>
+  <path d="M490 422V465M600 422V465M710 422V465" stroke="#25364a" stroke-width="7"/>
+  <circle cx="432" cy="570" r="25" fill="#fff1a8" stroke="#25364a" stroke-width="7"/><circle cx="768" cy="570" r="25" fill="#fff1a8" stroke="#25364a" stroke-width="7"/>
+</svg>
